@@ -1,0 +1,63 @@
+#bskyWidget {
+    margin-top: 15px;                /* tighten the gap to the widget above */
+}
+
+#bskyWidget h3 {
+    margin: 0 0 10px;
+}
+
+/* the height budget: change this to fit more or fewer posts */
+#bskyPosts {
+    position: relative;           /* needed so fitPosts can measure offsetTop */
+    max-height: 33vh;
+    overflow: hidden;
+}
+
+.bskyPost {
+    display: block;
+    text-decoration: none;
+    font-size: 16px;
+    margin-bottom: 12px;
+    padding-left: 10px;
+    border-left: 3px solid rgba(255, 255, 255, 0.4);
+}
+
+.bskyPost:hover {
+    border-left-color: rgb(246, 132, 240);
+}
+
+.bskyPost p {
+    margin: 0;
+    display: -webkit-box;
+    line-clamp: 3;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.bskyThumbs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin: 6px 0 2px;
+}
+
+.bskyPost .bskyThumb {
+    display: block;
+    width: 5vw;
+    height: auto;
+    margin: 0;
+    border: solid white 2px;
+    box-sizing: border-box;
+}
+
+.bskyPost span {
+    font-size: 12px;
+    opacity: 0.5;
+}
+
+/* tighten the gap above the bluesky widget */
+#recentMusicDiscoveries ul {
+    margin-top: 0;
+    margin-bottom: 0;
+}

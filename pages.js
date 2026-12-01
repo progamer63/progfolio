@@ -93,6 +93,11 @@ const pages = {
     </div>`,
     changes:`
     <h2 id="changes">
+        12/1/2026:
+        <ul>
+            <li>stop hotlinking icons (some went away)</li>
+            <li>add bluesky feed widget</li>
+        </ul>
         11/4/2026:
         <ul>
             <li>add photo viewer, click a photo and see it large</li>

@@ -5,10 +5,12 @@
     <link rel="stylesheet" href="main.css" type="text/css">
     <link rel="stylesheet" href="lastfm.css" type="text/css">
     <link rel="stylesheet" href="lightbox.css" type="text/css">
+    <link rel="stylesheet" href="bluesky.css" type="text/css">
     <script src="https://cdn.jsdelivr.net/npm/exifr@7.1.3/dist/full.umd.js"></script>
     <script src="pages.js"></script>
     <script src="splash.js"></script>
     <script src="lightbox.js"></script>
+    <script src="bluesky.js"></script>
     <link rel="icon" type="image/png" href="site-images/leacrop2w.jpg" />
     <meta property="og:title" content="prog.gay">
     <meta property="og:url" content="https://prog.gay/">
@@ -60,18 +62,18 @@
     <h2 id="about"></h2>
     <div id="scrollIndicator">▼</div>
     <div id="socials">
-        <a target="_blank" rel="noopener noreferrer" data-tooltip="bluesky" href="https://bsky.app/profile/prog.gay/"><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/bluesky.svg"></a>
-        <a target="_blank" rel="noopener noreferrer" data-tooltip="steam" href="https://steamcommunity.com/id/progdotgay/"><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/steam.svg"></a>
-        <a target="_blank" rel="noopener noreferrer" data-tooltip="tumblr" href="https://proggay.tumblr.com/"><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/tumblr.svg"></a>
-        <a target="_blank" rel="noopener noreferrer" data-tooltip="github" href="https://github.com/progamer63"><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/github-light.svg"></a>
-        <a target="_blank" rel="noopener noreferrer" data-tooltip="last.fm" href="https://www.last.fm/user/progamer63"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/last-fm.svg"></a>
-        <a target="_blank" rel="noopener noreferrer" data-tooltip="listenbrainz" href="https://listenbrainz.org/user/progdotgay/"><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/listenbrainz.svg"></a>
+        <a target="_blank" rel="noopener noreferrer" data-tooltip="bluesky" href="https://bsky.app/profile/prog.gay/"><img src="/site-images/icons/bluesky.svg"></a>
+        <a target="_blank" rel="noopener noreferrer" data-tooltip="steam" href="https://steamcommunity.com/id/progdotgay/"><img src="/site-images/icons/steam.svg"></a>
+        <a target="_blank" rel="noopener noreferrer" data-tooltip="tumblr" href="https://proggay.tumblr.com/"><img src="/site-images/icons/tumblr.svg"></a>
+        <a target="_blank" rel="noopener noreferrer" data-tooltip="github" href="https://github.com/progamer63"><img src="/site-images/icons/github-light.svg"></a>
+        <a target="_blank" rel="noopener noreferrer" data-tooltip="last.fm" href="https://www.last.fm/user/progamer63"><img src="/site-images/icons/last-fm.svg"></a>
+        <a target="_blank" rel="noopener noreferrer" data-tooltip="listenbrainz" href="https://listenbrainz.org/user/progdotgay/"><img src="/site-images/icons/listenbrainz.svg"></a>
     </div>
 </div>
 <div id="rightpanel">
     <div id="info">
         <h2 id="copyright">©2026 prog.gay</h2>
-        <h2 id="updated">updated: 11/4/2026</h2>
+        <h2 id="updated">updated: 12/1/2026</h2>
     </div>
     <div id="widgets">
         <div id="recentMusicDiscoveries" class="widget">
@@ -85,6 +87,10 @@
                 <li>los angeles: critical mass</li>
                 <li>the chemical brothers</li>
             </ul>
+        </div>
+        <div id="bskyWidget" class="widget">
+            <h3>latest from bluesky</h3>
+            <div id="bskyPosts">loading...</div>
         </div>
         <!-- this was a good idea but i need to figure out ci/cd to do this myself i think
             lastcollage dont retain images for more than a few hours (good thing)

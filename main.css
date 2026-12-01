@@ -345,8 +345,9 @@ a:hover {
     text-align:left;
     color:white;
     font-size:32px;
-    margin:10px 25px;
+    margin:10px 15px;
 }
+
 
 #albumcovers {
     position:relative;
@@ -467,16 +468,18 @@ a:hover {
     }
 
     .widget {
-        font-size:4vh;
+        font-size:1.5vw;
+        margin:0px 15px;
+    }
+
+    #lastfmwidget {
+        opacity:0;
     }
 
 }
 
 /* very short devices */
 @media screen and (max-height:600px) {
-    #lastfmwidget {
-        opacity:0;
-    }
 
     #socials img {
         width:36px;
