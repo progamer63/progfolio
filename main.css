@@ -49,7 +49,7 @@ body {
     vertical-align:top;
     font-size: 36px;
     color: rgba(255, 227, 45, 1);
-    font-family: 'Comic Sans MS';
+    font-family: 'Comic Sans MS', 'Comic Neue', cursive;
     text-shadow: 0 0 15px;
     animation: splash-animate 2s infinite ease;
     transform: rotate(-22deg);
@@ -344,8 +344,8 @@ a:hover {
     justify-content:center;
     text-align:left;
     color:white;
-    font-size:32px;
-    margin:10px 15px;
+    font-size:28px;
+    margin:5px 10px;
 }
 
 

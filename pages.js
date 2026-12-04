@@ -93,6 +93,11 @@ const pages = {
     </div>`,
     changes:`
     <h2 id="changes">
+        12/3/2026:
+        <ul>
+            <li>fix font sizing</li>
+            <li>add fallback fonts for splash</li>
+        </ul>
         12/1/2026:
         <ul>
             <li>stop hotlinking icons (some went away)</li>
