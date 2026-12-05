@@ -72,6 +72,10 @@ const pages = {
     i also got some dji mic minis, and a smallrig rgb light thing. hope to do more video sometime? want to learn it, but i still prefer photography.
     <br class=spacer>
     <div id="photogrid" oncontextmenu="return disableRightClick();">
+    <div class="photo"><img class="photo" src="files/PXL_20261205_021253489.RAW-02.ORIGINAL.jpg"></div>
+    <div class="photo"><img class="photo" src="files/IMG_20261204_224324.jpg"></div>
+    <div class="photo"><img class="photo" src="files/PXL_20261205_061428681.RAW-02.ORIGINAL2.jpg"></div>
+    <div class="photo"><img class="photo" src="files/PXL_20261205_052309180.RAW-02.ORIGINAL.jpg"></div>
     <div class="photo"><img class="photo" src="files/PXL_20261017_041550631.RAW-01.jpg"></div>
     <div class="photo"><img class="photo" src="files/IMG_1695.jpg"></div>
     <div class="photo"><img class="photo" src="files/PXL_20261017_042011514.RAW-02.ORIGINAL.jpg"></div>
@@ -93,11 +97,16 @@ const pages = {
     </div>`,
     changes:`
     <h2 id="changes">
+        12/5/2026:
+        <ul>
+            <li>AdP photos</li>
+            <li>comment out recent music discoveries widget</li>
+            <li>make bluesky widget the entire sidebar, i think it looks nicer</li>
+        </ul>
         12/3/2026:
         <ul>
             <li>fix font sizing</li>
             <li>add fallback fonts for splash</li>
-        </ul>
         12/1/2026:
         <ul>
             <li>stop hotlinking icons (some went away)</li>

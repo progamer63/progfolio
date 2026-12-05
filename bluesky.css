@@ -9,7 +9,7 @@
 /* the height budget: change this to fit more or fewer posts */
 #bskyPosts {
     position: relative;           /* needed so fitPosts can measure offsetTop */
-    max-height: 33vh;
+    max-height: 75vh;
     overflow: hidden;
 }
 
