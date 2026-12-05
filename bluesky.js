@@ -62,15 +62,27 @@ function fetchBsky() {
             }
 
             if (thumbs.length) {
+                const shown = thumbs.slice(0, MAX_IMAGES);
                 const row = document.createElement('div');
                 row.className = 'bskyThumbs';
-                thumbs.slice(0, MAX_IMAGES).forEach(t => {
+
+                // the widest image (biggest width/height) is the shortest at a given width,
+                // so its height becomes the height of every image in the row
+                const ratios = shown.filter(t => t.ratio).map(t => t.ratio.width / t.ratio.height);
+                if (ratios.length) {
+                    row.style.setProperty('--h', 'calc(var(--thumb-w) / ' + Math.max(...ratios) + ')');
+                }
+
+                shown.forEach(t => {
                     const img = document.createElement('img');
                     img.className = 'bskyThumb';
                     img.src = t.src;
                     img.alt = t.alt || '';
-                    // reserve the right height before the image loads
-                    if (t.ratio) img.style.aspectRatio = t.ratio.width + ' / ' + t.ratio.height;
+                    if (t.ratio) {
+                        img.style.setProperty('--ratio', t.ratio.width + ' / ' + t.ratio.height);
+                    } else {
+                        img.style.width = 'var(--thumb-w)';   // no ratio known (link cards)
+                    }
                     img.addEventListener('load', fitPosts);
                     row.appendChild(img);
                 });

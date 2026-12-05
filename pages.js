@@ -102,6 +102,7 @@ const pages = {
             <li>AdP photos</li>
             <li>comment out recent music discoveries widget</li>
             <li>make bluesky widget the entire sidebar, i think it looks nicer</li>
+            <li>fix bluesky widget photos. no photo can be taller than the shortest photo, width shrinks to fit the height</li>
         </ul>
         12/3/2026:
         <ul>

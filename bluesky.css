@@ -36,19 +36,22 @@
 }
 
 .bskyThumbs {
+    --thumb-w: 5vw;
     display: flex;
     flex-wrap: wrap;
+    align-items: flex-start;
     gap: 4px;
     margin: 6px 0 2px;
 }
 
 .bskyPost .bskyThumb {
     display: block;
-    width: 5vw;
-    height: auto;
+    height: var(--h, auto);
+    width: auto;
     margin: 0;
     border: solid white 2px;
     box-sizing: border-box;
+    object-fit: cover;
 }
 
 .bskyPost span {
