@@ -39,7 +39,8 @@ const pages = {
     friend sites:<br>
     <a target="_blank" rel="noopener noreferrer" href="https://zai-tm.ca/">zai-tm</a><br>
     <a target="_blank" rel="noopener noreferrer" href="https://kittycob.dev/">kittycob</a><br>
-    <a target="_blank" rel="noopener noreferrer" href="https://osh.dev/">osh</a><br>`,
+    <a target="_blank" rel="noopener noreferrer" href="https://osh.dev/">osh</a><br>
+    <a target="_blank" rel="noopener noreferrer" href="https://dark.ski">dark.ski</a><br>`,
     lab: `i got into homelabbing at the very start of 2026. i have a 12u 10inch rack with 3 raspberry pi 5s, a 2u screen, an HP 1L mini pc, and 2x 6tb hdds.
     in the future, it'll have a proper ubiquiti network setup to replace the unmanaged switch into unmanaged switch situation i have atm.<br class="spacer">
     the mini pc runs proxmox, and hosts various services. of note are jellyfin, gitea, netdata, navidrome, slskd, and home assistant.<br class="spacer">
