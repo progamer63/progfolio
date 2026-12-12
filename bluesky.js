@@ -34,14 +34,6 @@ function fitPosts() {
     });
 }
 
-// Show all posts, let the scrollbar handle overflow
-function showAllPosts() {
-    const box = document.querySelector('#bskyPosts');
-    const posts = [...box.querySelectorAll('.bskyPost')];
-    posts.forEach(p => p.style.display = '');  // show all posts
-    fitPosts();
-}
-
 function fetchBsky() {
     const box = document.querySelector('#bskyPosts');
     const url = 'https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed'
@@ -56,10 +48,6 @@ function fetchBsky() {
             .slice(0, MAX_POSTS);
 
         box.innerHTML = '';
-        
-        // Call showAllPosts immediately after clearing the box
-        showAllPosts();
-        
         posts.forEach(({ post, thumbs }) => {
             const a = document.createElement('a');
             a.className = 'bskyPost';
@@ -95,8 +83,15 @@ function fetchBsky() {
                     } else {
                         img.style.width = 'var(--thumb-w)';   // no ratio known (link cards)
                     }
+                    img.addEventListener('load', fitPosts);
                     row.appendChild(img);
                 });
+                
+                // Add single-image class if only one thumb
+                if (row.children.length === 1) {
+                    a.classList.add('single-image');
+                }
+                
                 a.appendChild(row);
             }
 
@@ -109,6 +104,7 @@ function fetchBsky() {
 
             box.appendChild(a);
         });
+        fitPosts();
     })
     .catch(() => { box.textContent = "couldn't reach bluesky"; });
 }
@@ -116,5 +112,5 @@ function fetchBsky() {
 document.addEventListener('DOMContentLoaded', () => {
     fetchBsky();
     //setInterval(fetchBsky, 300000); //refresh every 5 minutes
-    window.addEventListener('resize', showAllPosts);
+    window.addEventListener('resize', fitPosts);
 });

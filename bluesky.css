@@ -9,37 +9,8 @@
 /* the height budget: change this to fit more or fewer posts */
 #bskyPosts {
     position: relative;           /* needed so fitPosts can measure offsetTop */
-    max-height: min(75vh, 900px);
-    overflow: auto;
-    mask-image: linear-gradient(
-        to bottom,
-        transparent 0px,
-        black 15px,
-        black calc(100% - 15px),
-        transparent 100%
-    );
-}
-
-#bskyPosts::-webkit-scrollbar {
-    width: 3px;
-}
-
-#bskyPosts::-webkit-scrollbar-track {
-    background: transparent;
-}
-
-#bskyPosts::-webkit-scrollbar-thumb {
-    background: rgba(63,63,63,0.6);
-    border-radius: 2px;
-}
-
-#bskyPosts::-webkit-scrollbar-thumb:hover {
-    background: rgba(63,63,63,0.8);
-}
-
-/* Firefox scrollbar */
-#bskyPosts {
-    scrollbar-color: rgba(63,63,63,0.6) transparent;
+    max-height: 75vh;
+    overflow: hidden;
 }
 
 .bskyPost {
@@ -49,17 +20,6 @@
     margin-bottom: 12px;
     padding-left: 10px;
     border-left: 3px solid rgba(255, 255, 255, 0.4);
-    transition: opacity 0.3s ease, transform 0.3s ease;
-}
-
-.bskyPost.fade-in {
-    opacity: 1;
-    transform: none;
-}
-
-.bskyPost.fade-out {
-    opacity: 0;
-    transform: translateY(5px);
 }
 
 .bskyPost:hover {
@@ -82,6 +42,17 @@
     align-items: flex-start;
     gap: 4px;
     margin: 6px 0 2px;
+}
+
+/* make single-image posts full width */
+.bskyPost.single-image .bskyThumb {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+}
+
+.bskyPost.single-image .bskyThumb img {
+    max-width: calc(100% - 16px); /* account for left border */
 }
 
 .bskyPost .bskyThumb {

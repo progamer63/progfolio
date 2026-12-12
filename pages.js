@@ -98,6 +98,11 @@ const pages = {
     </div>`,
     changes:`
     <h2 id="changes">
+        12/11/2026:
+        <ul>
+            <li>add dark.ski to greets :agahi:</li>
+            <li>single image posts have a large image</li>
+        </ul>
         12/5/2026:
         <ul>
             <li>AdP photos</li>
